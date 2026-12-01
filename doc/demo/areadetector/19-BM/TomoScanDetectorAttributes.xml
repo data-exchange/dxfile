@@ -10,7 +10,7 @@
      from 7-BM are worth knowing:
 
        * 19-BM has no optics server.  The six optics attributes come from the
-         tomoscan IOC's own records via $(TC), exactly as at 7-BM; do not
+         tomoscan IOC own records via $(TC), exactly as at 7-BM; do not
          repoint them at an MCTOptics prefix copied from 2-BM or 32-ID.
 
        * S:TopUpStatus, used by 7-BM and 2-BM, no longer exists: APS-U replaced
@@ -114,7 +114,7 @@
          and the centering pair on top of the rotary.  Attribute names follow
          7-BM so files from the two stations have the same shape, but the
          hexapod axis order differs: 7-BM is m1 Z / m2 X / m3 Y, 19-BM is
-         m1 X / m2 Y / m3 Z.  Do not copy 7-BM's sources. -->
+         m1 X / m2 Y / m3 Z.  Do not copy 7-BM sources. -->
     <Attribute name="SampleX"                       type="EPICS_PV" source="19bmHXP:m1.RBV"                   dbrtype="DBR_DOUBLE"  description="Hexapod X (mm)"/>
     <Attribute name="SampleY"                       type="EPICS_PV" source="19bmHXP:m2.RBV"                   dbrtype="DBR_DOUBLE"  description="Hexapod Y (mm)"/>
     <Attribute name="SampleZ"                       type="EPICS_PV" source="19bmHXP:m3.RBV"                   dbrtype="DBR_DOUBLE"  description="Hexapod Z (mm)"/>
